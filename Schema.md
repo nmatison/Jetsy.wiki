@@ -8,7 +8,6 @@
 |image_url| string | 
 | session_token  | string  | not null, unique, indexed  |
 | date_created  | integer  | not null |
-| date_updated  | integer  | not null  |
 
 ### Products
 |Column|Data-Type|Details|
@@ -20,7 +19,6 @@
 | price | float | not null|
 |image_url|string|not null|
 | date_created  | integer  | not null |
-| date_updated  | integer  | not null  |
 
 ### Shopping Cart
 |Column|Data-Type|Details|
@@ -30,7 +28,6 @@
 | product_id  | integer  |not null, indexed, foreign key|
 | quantity | integer | not null|
 | date_created  | integer  | not null |
-| date_updated  | integer  | not null  |
 
 ### Reviews
 |Column|Data-Type|Details|
@@ -41,4 +38,22 @@
 | rating | integer | not null |
 | body  | text  | not null |
 | date_created  | integer  | not null |
-| date_updated  | integer  | not null  |
+
+
+## Bonus (if time permits)
+
+### Favorites
+|Column|Data-Type|Details|
+|------|---------|-------|
+| id  | integer  | not null primary_key, unique  |
+| user_id  | integer  |not null, indexed, foreign key   |
+| product_id  | integer  |not null, indexed, foreign key|
+| date_created  | integer  | not null |
+
+### Categories
+|Column|Data-Type|Details|
+|------|---------|-------|
+| id  | integer  | not null primary_key, unique  |
+|category_name| string| not null, unique, indexed|
+| product_id  | integer  |not null, indexed, foreign key|
+| date_created  | integer  | not null |
