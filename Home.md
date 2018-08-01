@@ -5,4 +5,4 @@ Welcome to the bestsy wiki!
 
 Bestsy Heroku [link does not work yet]
 
-* [MVP List] (https://github.com/nmatison/bestsy/wiki/MVP-List)
+* [MVP-List](https://github.com/nmatison/bestsy/wiki/MVP-List)
