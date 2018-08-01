@@ -1,5 +1,5 @@
 
-### Users
+### `Users`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | id  | integer  | not null, primary_key, unique  |
@@ -9,7 +9,7 @@
 | session_token  | string  | not null, unique, indexed  |
 | date_created  | integer  | not null |
 
-### Products
+### `Products`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | id  | integer  | not null, primary_key, unique  |
@@ -20,7 +20,7 @@
 |image_url|string|not null|
 | date_created  | integer  | not null |
 
-### Shopping Cart
+### `Shopping Cart`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | id  | integer  | not null, primary_key, unique  |
@@ -29,7 +29,7 @@
 | quantity | integer | not null|
 | date_created  | integer  | not null |
 
-### Reviews
+### `Reviews`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | id  | integer  | not null primary_key, unique  |
@@ -42,7 +42,7 @@
 
 ## Bonus (if time permits)
 
-### Favorites
+### `Favorites`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | id  | integer  | not null primary_key, unique  |
@@ -50,7 +50,7 @@
 | product_id  | integer  |not null, indexed, foreign key|
 | date_created  | integer  | not null |
 
-### Categories
+### `Categories`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | id  | integer  | not null primary_key, unique  |
