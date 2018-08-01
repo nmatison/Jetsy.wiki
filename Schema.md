@@ -17,7 +17,7 @@
 | user_id  | integer  |not null, indexed, foreign key   |
 | product_name  | string  |not null|
 | description  | text  | not null |
-| price | float | |not null|
+| price | float | not null|
 |image_url|string|not null|
 | date_created  | integer  | not null |
 | date_updated  | integer  | not null  |
@@ -39,6 +39,6 @@
 | user_id  | integer  |not null, indexed, foreign key   |
 | product_id  | integer  |not null, indexed, foreign key|
 | rating | integer | not null |
-| body  | text  | not_null |
+| body  | text  | not null |
 | date_created  | integer  | not null |
 | date_updated  | integer  | not null  |
