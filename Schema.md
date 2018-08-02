@@ -14,7 +14,6 @@
 |------|---------|-------|
 | id  | integer  | not null, primary_key, unique  |
 | user_id  | integer  |not null, indexed, foreign key   |
-| category_id| integer | not null, indexed, foreign key|
 | product_name  | string  |not null|
 | description  | text  | not null |
 | price | float | not null|
@@ -56,5 +55,11 @@
 |------|---------|-------|
 | id  | integer  | not null primary_key, unique  |
 |category_name| string| not null, unique, indexed|
-| product_id  | integer  |not null, indexed, foreign key|
 | date_created  | integer  | not null |
+
+### `Categorizes (joins table for categories and products)`
+|Column|Data-Type|Details|
+|------|---------|-------|
+| id  | integer  | not null primary_key, unique  |
+|product_id| string| not null, unique, indexed|
+| category_id  | integer  | not null |
