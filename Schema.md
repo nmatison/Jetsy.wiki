@@ -35,8 +35,9 @@
 | id  | integer  | not null primary_key, unique  |
 | user_id  | integer  |not null, indexed, foreign key   |
 | product_id  | integer  |not null, indexed, foreign key|
-| rating | integer |  |
-| body  | text  | not null |
+| rating | integer | not_null |
+| title | string | |
+| body  | text  |  |
 | date_created  | integer  | not null |
 
 
