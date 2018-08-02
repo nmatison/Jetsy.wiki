@@ -105,8 +105,9 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    New User: ["Username and/password cannot be blank"],
+    ReviewForm: ["Rating cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
 ```
