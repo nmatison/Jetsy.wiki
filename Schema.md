@@ -63,3 +63,4 @@
 | id  | integer  | not null primary_key, unique  |
 |product_id| string| not null, unique, indexed|
 | category_id  | integer  | not null |
+| date_created  | integer  | not null |
