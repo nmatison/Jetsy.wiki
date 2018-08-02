@@ -29,13 +29,13 @@
 | quantity | integer | not null|
 | date_created  | integer  | not null |
 
-### `Reviews`
+### `Reviews/Ratings`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | id  | integer  | not null primary_key, unique  |
 | user_id  | integer  |not null, indexed, foreign key   |
 | product_id  | integer  |not null, indexed, foreign key|
-| rating | integer | not null |
+| rating | integer |  |
 | body  | text  | not null |
 | date_created  | integer  | not null |
 
