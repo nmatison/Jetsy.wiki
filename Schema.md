@@ -14,6 +14,7 @@
 |------|---------|-------|
 | id  | integer  | not null, primary_key, unique  |
 | user_id  | integer  |not null, indexed, foreign key   |
+| category_id| integer | not null, indexed, foreign key|
 | product_name  | string  |not null|
 | description  | text  | not null |
 | price | float | not null|
