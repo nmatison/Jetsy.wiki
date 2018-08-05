@@ -3,7 +3,7 @@
 
 * `Root`
   * `App`
-    *`Nav Bar
+    *`Nav Bar`
     * `main` (where all rendering is done)
     * `footer`
 
