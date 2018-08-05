@@ -18,12 +18,12 @@
 * `DELETE /api/products` - delete a product
 
 
-###Shopping Cart
+### `Shopping Cart`
 * `GET /api/shopping_cart`-use count of all products to display the #of products on the main page (or when cart is clicked).
 * `GET /api/shopping_cart/:id`-displays the shopping cart all products contained.
 * `POST /api/shopping_cart`-create shopping cart
 * `PATCH /api/shoppping_cart`-update shopping cart
 
-###Reviews/Ratings
+### `Reviews/Ratings`
 * `POST /api/products/reviews`-displays review/rating
 * `DELETE /api/reviews`-delete a review
