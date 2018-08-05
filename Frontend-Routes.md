@@ -1,12 +1,13 @@
 ## Frontend Routes
-Components:
-*`Root`
+### Components:
+
+* `Root`
   * `App`
     *`Nav Bar
     * `main` (where all rendering is done)
     * `footer`
 
-
+### Routes
 * `/` - splash page
 * `/login` -login page
 * `/signup` -sign up page
