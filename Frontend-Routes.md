@@ -7,7 +7,7 @@
     * `main` (where all rendering is done)
     * `footer`
 
-### Routes
+### Routes:
 * `/` - splash page
 * `/login` -login page
 * `/signup` -sign up page
