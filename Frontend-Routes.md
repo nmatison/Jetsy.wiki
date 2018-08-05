@@ -8,7 +8,7 @@ Components:
 
 
 * `/` - splash page
-* `/login' -login page
+* `/login` -login page
 * `/signup` -sign up page
 * `/products` -all products page
 * `/products/new` -create a new product
