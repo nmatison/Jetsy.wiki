@@ -2,7 +2,7 @@
 ### Components:
 
 * `Root`
-  * `App`
+  *`App`
     *`Nav Bar`
     * `main` (where all rendering is done)
     * `footer`
