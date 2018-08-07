@@ -2,23 +2,27 @@
 ### `Users`
 |Column|Data-Type|Details|
 |------|---------|-------|
-| id  | integer  | not null, primary_key, unique  |
-| username  | string  |not null, unique, indexed   |
-| password_digest  | string  |not null|
-|image_url| string | 
-| session_token  | string  | not null, unique, indexed  |
-| date_created  | integer  | not null |
+| `id`  | integer  | not null, primary_key, unique  |
+| `username`  | string  |not null, unique, indexed   |
+| `password_digest`  | string  |not null|
+| `session_token`  | string  | not null, unique, indexed  |
+| `date_created`  | integer  | not null |
+
+* A user has many products, reviews, and a shopping cart.
+* `Username` and `session_token` are indexed
 
 ### `Products`
 |Column|Data-Type|Details|
 |------|---------|-------|
-| id  | integer  | not null, primary_key, unique  |
-| user_id  | integer  |not null, indexed, foreign key   |
-| product_name  | string  |not null|
-| description  | text  | not null |
-| price | float | not null|
-|image_url|string|not null|
-| date_created  | integer  | not null |
+| `id`  | integer  | not null, primary_key, unique  |
+| `user_id`  | integer  |not null, indexed, foreign key   |
+| `product_name`  | string  |not null, indexed|
+| `description`  | text  | not null |
+| `price` | float | not null|
+| `date_created`  | integer  | not null |
+
+* A product belongs to a user and it has many reviews.
+* `User_id` and `product_name` are indexed.
 
 ### `Shopping Cart`
 |Column|Data-Type|Details|
