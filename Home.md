@@ -9,6 +9,6 @@ Bestsy Heroku [link does not work yet]
 * [Schema](https://github.com/nmatison/bestsy/wiki/Schema)
 * [Backend Routes](https://github.com/nmatison/bestsy/wiki/Backend-Routes)
 * [State Shape](https://github.com/nmatison/bestsy/wiki/State-Shape)
-* [Component Hierarchy and Wire Frames](https://github.com/nmatison/bestsy/wiki/Component-Hierarchy-and-Wire-Frames)
+* [Frontend Routes](https://github.com/nmatison/bestsy/wiki/Frontend-Routes)
 
 
