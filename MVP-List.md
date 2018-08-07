@@ -1,3 +1,5 @@
+Bestsy is a clone of Etsy that centers around traveling. Users are able to post and sell products that they have made that relate to traveling. This includes, books, comfort items, food, luggage/bags, containers, etc.
+
 ### 1. Hosting on Heroku (08/07/2018)
 
 ### 2. User Sign Up, Login, and guest/demo login (08/08/2018, 2 days)
@@ -23,5 +25,4 @@
 
 ### 7. Production README and finishing touches (08/17/2018, 1 day)
   * Production README for the project.
-  * Finish up any final touches (css elements, bonus features, etc.)
- 
+  * Finish up any final touches (css elements, bonus features, etc.
