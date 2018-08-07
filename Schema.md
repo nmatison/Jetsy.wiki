@@ -27,23 +27,28 @@
 ### `Shopping Cart`
 |Column|Data-Type|Details|
 |------|---------|-------|
-| id  | integer  | not null, primary_key, unique  |
-| user_id  | integer  |not null, indexed, foreign key   |
-| product_id  | integer  |not null, indexed, foreign key|
-| quantity | integer | not null|
-| date_created  | integer  | not null |
+| `id` | integer  | not null, primary_key, unique  |
+| `user_id`  | integer  |not null, indexed, foreign key   |
+| `product_id`  | integer  |not null, indexed, foreign key|
+| `quantity` | integer | not null|
+| `date_created`  | integer  | not null |
+
+* A shopping cart belongs to a user, and it has many products.
+* `user_id` and `product_id` are both indexed.
 
 ### `Reviews/Ratings`
 |Column|Data-Type|Details|
 |------|---------|-------|
-| id  | integer  | not null primary_key, unique  |
-| user_id  | integer  |not null, indexed, foreign key   |
-| product_id  | integer  |not null, indexed, foreign key|
-| rating | integer | not_null |
-| title | string | |
-| body  | text  |  |
-| date_created  | integer  | not null |
+| `id`  | integer  | not null primary_key, unique  |
+| `user_id`  | integer  |not null, indexed, foreign key   |
+| `product_id`  | integer  |not null, indexed, foreign key|
+| `rating` | integer | not_null |
+| `title` | string | |
+| `body`  | text  |  |
+| `date_created`  | integer  | not null |
 
+* Reviews belong to a user and a product.
+* `user_id` and `product_id` are indexed
 
 ## Bonus (if time permits)
 
