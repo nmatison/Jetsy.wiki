@@ -1,6 +1,6 @@
-## Bestsy Design Documents
-### Welcome to the bestsy wiki!
-Bestsy Heroku [link does not work yet]
+## Jetsy Design Documents
+### Welcome to the jetsy wiki!
+Jettsy Heroku [link does not work yet]
 
 * [MVP-List](https://github.com/nmatison/bestsy/wiki/MVP-List)
 * [Schema](https://github.com/nmatison/bestsy/wiki/Schema)
