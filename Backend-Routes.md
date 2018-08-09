@@ -12,7 +12,7 @@
 
 ### `products`
 * `GET /api/products` - returns all products(filtered out by params in the search)
-* `GET * /api/products/:id - product show page
+* `GET * /api/products/:id` - product show page
 * `POST /api/products` - create a new product
 * `PATCH /api/products` - update a product
 * `DELETE /api/products` - delete a product
