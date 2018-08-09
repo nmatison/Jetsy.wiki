@@ -106,7 +106,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
     New User: ["Username and/password cannot be blank"],
-    ReviewForm: ["Rating cannot be blank"],
+    ReviewForm: ["Rating cannot be blank"]
   },
   session: { currentUserId: 1 }
 }
