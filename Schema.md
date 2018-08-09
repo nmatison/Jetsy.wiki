@@ -29,12 +29,19 @@
 |------|---------|-------|
 | `id` | integer  | not null, primary_key, unique  |
 | `user_id`  | integer  |not null, indexed, foreign key   |
+
+* A shopping cart belongs to a user, and it has many products.
+* `user_id` is indexed.
+
+### `Checkout`
+| `id` | integer  | not null, primary_key, unique  |
+| `shopping_cart_id`  | integer  |not null, indexed, foreign key|
 | `product_id`  | integer  |not null, indexed, foreign key|
 | `quantity` | integer | not null|
 | `date_created`  | integer  | not null |
 
-* A shopping cart belongs to a user, and it has many products.
-* `user_id` and `product_id` are both indexed.
+* checkout belongs to a shopping cart and a product.
+* `shopping_cart_id` and `product_id` are both indexed.
 
 ### `Reviews/Ratings`
 |Column|Data-Type|Details|
