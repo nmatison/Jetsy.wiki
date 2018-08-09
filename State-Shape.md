@@ -42,7 +42,7 @@
         image_url:"still_need_to_figure_this_out.jpg"
       }
     },
-    Shopping Cart: {
+     shoppingCart: {
       1: {
         id: 1,
         user_id: 3,
@@ -56,7 +56,7 @@
         quantity: 1
       }
     },
-    Reviews: {
+    reviews: {
       1: {
         id: 1,
         user_id: 2,
@@ -72,14 +72,14 @@
         body: "5 big ones"
       }
     },
-    Favorites: {
+    favorites: {
       1: {
         id: 1,
         user_id: 2,
         product_id: 2
       }
     },
-    Categories: {
+    categories: {
       1: {
         id: 1,
         category_name: "Books",
@@ -89,7 +89,7 @@
         category_name: "Comfort"
       },
     },
-    Categorizes: {
+    categorizes: {
       1. {
         product_id: 1,
         category_id: 2
