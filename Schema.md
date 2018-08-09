@@ -34,6 +34,8 @@
 * `user_id` is indexed.
 
 ### `Checkout`
+|Column|Data-Type|Details|
+|------|---------|-------|
 | `id` | integer  | not null, primary_key, unique  |
 | `shopping_cart_id`  | integer  |not null, indexed, foreign key|
 | `product_id`  | integer  |not null, indexed, foreign key|
