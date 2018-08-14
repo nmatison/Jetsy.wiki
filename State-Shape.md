@@ -7,21 +7,21 @@
         username: "Nick92",
         passwordDigest: "hashed1234",
         sessionToken: "urlsafe1234",
-        imageUrl:"need_to_figure_this_out.jpg"
+        imageUrl: "need_to_figure_this_out.jpg"
       },
       2: {
         id: 2,
         username: "Jeffeasy",
         passwordDigest: "hashed1234",
         sessionToken: "urlsafe1234",
-        imageUrl:"need_to_figure_this_out.jpg"
+        imageUrl: "need_to_figure_this_out.jpg"
       },
       3: {
         id: 3,
         username: "momof4",
         passwordDigest: "hashed1234",
         sessionToken: "urlsafe1234",
-        imageUrl:"need_to_figure_this_out.jpg"
+        imageUrl: "need_to_figure_this_out.jpg"
       }
     },
     products: {
@@ -39,7 +39,7 @@
         productName: "256 Travel Tips",
         description: "256 Fun Travel Trips!",
         price: "$25.79",
-        imageUrl:"still_need_to_figure_this_out.jpg"
+        imageUrl: "still_need_to_figure_this_out.jpg"
       }
     },
      shoppingCart: {
