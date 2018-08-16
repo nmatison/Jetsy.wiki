@@ -33,7 +33,7 @@
 * A shopping cart belongs to a user, and it has many products.
 * `user_id` is indexed.
 
-### `Checkout`
+### `Shopping Cart Item`
 |Column|Data-Type|Details|
 |------|---------|-------|
 | `id` | integer  | not null, primary_key, unique  |
